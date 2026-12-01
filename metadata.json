@@ -1,0 +1,6 @@
+{
+  "name": "ServiceFlow FieldOps — ระบบแจ้งซ่อมและบริการหลังการขาย",
+  "description": "ระบบ Helpdesk และบริหารงานช่างภาคสนาม พร้อมแผนที่นำทาง GPS การเชื่อมต่อ LINE LIFF & Webhook และการแจ้งเตือนอัตโนมัติด้วย Supabase",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
